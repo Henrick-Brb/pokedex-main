@@ -59,8 +59,13 @@ Durante o desenvolvimento, os seguintes requisitos foram atendidos:
 ## 📸 Captura de tela (exemplo)
 
 <div align="center">
-  <video src="./pokedex/assets/WhatsApp Video 2026-04-30 at 13.24.02.mp4" controls width="300"></video>
+  <a href="./pokedex/assets/VideoPokeApi.mp4">
+    <img src="./pokedex/assets/TelaPokeApi.jpeg" width="200" />
+    <br/>
+    Clique aqui para assistir o vídeo
+  </a>
 </div>
+
 
 Desenvolvido como atividade acadêmica para a disciplina de Programação de Aplicativos Móveis – 5º semestre.
 
